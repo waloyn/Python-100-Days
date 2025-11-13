@@ -1,0 +1,123 @@
+{
+  "app": {
+    "name": "现代天气预报",
+    "version": "1.0.0",
+    "description": "一个功能完整的现代化天气预报网页应用"
+  },
+  "defaults": {
+    "city": "北京",
+    "theme": "light",
+    "language": "zh-CN",
+    "units": {
+      "temperature": "celsius",
+      "windSpeed": "ms",
+      "pressure": "hPa",
+      "visibility": "km"
+    }
+  },
+  "api": {
+    "weather": {
+      "baseUrl": "https://api.open-meteo.com/v1/forecast",
+      "parameters": {
+        "current": [
+          "temperature_2m",
+          "apparent_temperature", 
+          "relativehumidity_2m",
+          "pressure_msl",
+          "windspeed_10m",
+          "visibility",
+          "weathercode"
+        ],
+        "daily": [
+          "weathercode",
+          "temperature_2m_max",
+          "temperature_2m_min", 
+          "precipitation_probability_max"
+        ],
+        "forecast_days": 7,
+        "timezone": "auto"
+      }
+    },
+    "geocoding": {
+      "baseUrl": "https://nominatim.openstreetmap.org",
+      "acceptLanguage": "zh-CN",
+      "limit": 1
+    }
+  },
+  "ui": {
+    "theme": {
+      "light": {
+        "primaryColor": "#3b82f6",
+        "secondaryColor": "#60a5fa",
+        "backgroundColor": "#f8fafc",
+        "cardBackground": "#ffffff",
+        "textPrimary": "#1e293b",
+        "textSecondary": "#64748b",
+        "borderColor": "#e2e8f0"
+      },
+      "dark": {
+        "primaryColor": "#60a5fa",
+        "secondaryColor": "#3b82f6", 
+        "backgroundColor": "#0f172a",
+        "cardBackground": "#1e293b",
+        "textPrimary": "#f1f5f9",
+        "textSecondary": "#94a3b8",
+        "borderColor": "#334155"
+      }
+    },
+    "animations": {
+      "duration": "0.3s",
+      "easing": "ease"
+    },
+    "breakpoints": {
+      "mobile": "480px",
+      "tablet": "768px",
+      "desktop": "1024px"
+    }
+  },
+  "features": {
+    "geolocation": true,
+    "themeToggle": true,
+    "autoRefresh": false,
+    "refreshInterval": 300000,
+    "localStorage": true,
+    "errorHandling": true,
+    "loadingIndicator": true
+  },
+  "weatherCodes": {
+    "0": { "description": "晴朗", "icon": "sun" },
+    "1": { "description": "主要晴朗", "icon": "cloud-sun" },
+    "2": { "description": "部分多云", "icon": "cloud-sun" },
+    "3": { "description": "阴天", "icon": "cloud" },
+    "45": { "description": "雾", "icon": "smog" },
+    "48": { "description": "雾凇", "icon": "smog" },
+    "51": { "description": "小毛毛雨", "icon": "cloud-rain" },
+    "53": { "description": "毛毛雨", "icon": "cloud-rain" },
+    "55": { "description": "大毛毛雨", "icon": "cloud-showers-heavy" },
+    "56": { "description": "冰冻毛毛雨", "icon": "cloud-meatball" },
+    "57": { "description": "大冰冻毛毛雨", "icon": "cloud-meatball" },
+    "61": { "description": "小雨", "icon": "cloud-rain" },
+    "63": { "description": "中雨", "icon": "cloud-showers-heavy" },
+    "65": { "description": "大雨", "icon": "cloud-showers-heavy" },
+    "66": { "description": "冰冻小雨", "icon": "cloud-meatball" },
+    "67": { "description": "冰冻大雨", "icon": "cloud-meatball" },
+    "71": { "description": "小雪", "icon": "snowflake" },
+    "73": { "description": "中雪", "icon": "snowflake" },
+    "75": { "description": "大雪", "icon": "snowflake" },
+    "77": { "description": "雪粒", "icon": "snowflake" },
+    "80": { "description": "小阵雨", "icon": "cloud-rain" },
+    "81": { "description": "中阵雨", "icon": "cloud-showers-heavy" },
+    "82": { "description": "大阵雨", "icon": "cloud-showers-heavy" },
+    "85": { "description": "小阵雪", "icon": "snowflake" },
+    "86": { "description": "大阵雪", "icon": "snowflake" },
+    "95": { "description": "雷暴", "icon": "bolt" },
+    "96": { "description": "小冰雹雷暴", "icon": "cloud-bolt" },
+    "99": { "description": "大冰雹雷暴", "icon": "cloud-bolt" }
+  },
+  "development": {
+    "debugMode": false,
+    "apiTimeout": 10000,
+    "retryAttempts": 3,
+    "retryDelay": 1000
+  }
+}

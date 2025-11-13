@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>现代天气预报</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-cloud-sun"></i> 现代天气预报</h1>
+            <div class="location-controls">
+                <input type="text" id="cityInput" placeholder="输入城市名称..." />
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+                <button id="locationBtn" title="使用当前位置"><i class="fas fa-location-dot"></i></button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- 当前天气信息 -->
+            <section class="current-weather">
+                <div class="weather-header">
+                    <div class="location-info">
+                        <h2 id="cityName">北京</h2>
+                        <p id="currentDateTime">2024年1月1日 星期一 12:00</p>
+                    </div>
+                    <div class="theme-toggle">
+                        <button id="themeToggle" title="切换主题">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="weather-main">
+                    <div class="temperature-display">
+                        <div class="current-temp">
+                            <span id="currentTemp">--°</span>
+                            <i id="weatherIcon" class="fas fa-sun weather-icon"></i>
+                        </div>
+                        <div class="temp-details">
+                            <p>体感温度: <span id="feelsLike">--°</span></p>
+                            <p id="weatherDesc">获取中...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <i class="fas fa-wind"></i>
+                            <span>风速</span>
+                            <span id="windSpeed">-- m/s</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-droplet"></i>
+                            <span>湿度</span>
+                            <span id="humidity">--%</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-gauge"></i>
+                            <span>气压</span>
+                            <span id="pressure">-- hPa</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-eye"></i>
+                            <span>能见度</span>
+                            <span id="visibility">-- km</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7天天气预报 -->
+            <section class="forecast-section">
+                <h3><i class="fas fa-calendar-days"></i> 7天天气预报</h3>
+                <div class="forecast-container" id="forecastContainer">
+                    <!-- 预报卡片将通过JavaScript动态生成 -->
+                </div>
+            </section>
+
+            <!-- 加载状态 -->
+            <div class="loading" id="loading">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>正在获取天气数据...</p>
+            </div>
+
+            <!-- 错误信息 -->
+            <div class="error-message" id="errorMessage" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p id="errorText">获取天气数据失败</p>
+                <button id="retryBtn">重试</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>数据来源: Open-Meteo API | <a href="https://open-meteo.com" target="_blank">了解更多</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

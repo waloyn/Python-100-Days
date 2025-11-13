@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天气预报应用演示</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .demo-section {
+            background: #f5f5f5;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .feature-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .feature-list li:before {
+            content: "✅ ";
+            color: green;
+            font-weight: bold;
+        }
+        .launch-button {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            margin: 20px 0;
+            transition: background 0.3s;
+        }
+        .launch-button:hover {
+            background: #0056b3;
+        }
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .tech-item {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌤️ 现代天气预报应用演示</h1>
+    
+    <div class="demo-section">
+        <h2>📋 项目概述</h2>
+        <p>这是一个功能完整的现代化天气预报网页应用，采用纯前端技术开发，无需后端服务器支持。应用具有美观的界面设计、流畅的用户体验和丰富的功能特性。</p>
+        
+        <a href="index.html" class="launch-button">🚀 启动天气应用</a>
+    </div>
+
+    <div class="demo-section">
+        <h2>✨ 核心功能</h2>
+        <ul class="feature-list">
+            <li>实时天气数据显示（温度、湿度、风速、气压等）</li>
+            <li>7天天气预报，包含每日最高/最低温度</li>
+            <li>城市搜索功能，支持中英文城市名称</li>
+            <li>地理定位，自动获取当前位置天气</li>
+            <li>深色/浅色主题切换，自动保存用户偏好</li>
+            <li>响应式设计，完美适配手机、平板和桌面</li>
+            <li>加载状态指示和错误处理机制</li>
+            <li>流畅的动画效果和微交互</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>🛠️ 技术栈</h2>
+        <div class="tech-stack">
+            <div class="tech-item">
+                <h3>HTML5</h3>
+                <p>语义化标签<br>现代网页结构</p>
+            </div>
+            <div class="tech-item">
+                <h3>CSS3</h3>
+                <p>Grid/Flexbox布局<br>CSS变量主题系统</p>
+            </div>
+            <div class="tech-item">
+                <h3>JavaScript ES6+</h3>
+                <p>模块化代码<br>异步数据处理</p>
+            </div>
+            <div class="tech-item">
+                <h3>Open-Meteo API</h3>
+                <p>免费天气数据<br>全球覆盖</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>🎨 设计特色</h2>
+        <ul class="feature-list">
+            <li>现代化卡片式设计风格</li>
+            <li>优雅的颜色搭配和渐变背景</li>
+            <li>丰富的天气图标和动画效果</li>
+            <li>直观的数据可视化展示</li>
+            <li>无障碍设计考虑</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>📱 响应式适配</h2>
+        <p>应用采用移动优先的设计理念，在不同设备上都能提供最佳的用户体验：</p>
+        <ul class="feature-list">
+            <li>手机端 (< 480px): 紧凑布局，触摸优化</li>
+            <li>平板端 (480px - 768px): 平衡的界面设计</li>
+            <li>桌面端 (> 768px): 完整功能展示</li>
+        </ul>
+    </div>
+
+    <div class="demo-section">
+        <h2>🔧 使用说明</h2>
+        <ol>
+            <li>点击上方"启动天气应用"按钮打开应用</li>
+            <li>默认显示北京的天气，可以搜索其他城市</li>
+            <li>点击定位按钮获取当前位置天气</li>
+            <li>点击右上角图标切换深色/浅色主题</li>
+            <li>查看7天天气预报了解未来天气趋势</li>
+        </ol>
+    </div>
+
+    <div class="demo-section">
+        <h2>📊 数据来源</h2>
+        <p><strong>Open-Meteo API</strong> - 提供准确的天气预报数据</p>
+        <p><strong>OpenStreetMap</strong> - 提供地理编码服务</p>
+        <p><strong>Font Awesome</strong> - 提供精美的天气图标</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding: 20px; background: #f0f0f0; border-radius: 8px;">
+        <h3>🎯 立即体验</h3>
+        <p>点击下方按钮开始使用现代化天气预报应用</p>
+        <a href="index.html" class="launch-button">🌤️ 打开天气预报</a>
+    </div>
+</body>
+</html>
